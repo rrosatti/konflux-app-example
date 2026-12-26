@@ -168,7 +168,7 @@ spec:
         - name: name
           value: init
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:afdfe20be5a7ac3e4e1f621e91944306518921c7bbd74fc5a0699950816369a2
+          value: quay.io/konflux-ci/tekton-catalog/task-init:0.4.4@sha256:1037ff844838aacfde4095cee1d1c87ebe77509d921e29d655503dd31e8945e1
         - name: kind
           value: task
         resolver: bundles
@@ -313,7 +313,7 @@ spec:
         - name: name
           value: build-image-index
         - name: bundle
-          value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:1aee73c21f47c9ae0554c97415ec97f200eb195f8aa33b32e83dee4a439e72d3
+          value: quay.io/konflux-ci/tekton-catalog/task-build-image-index:0.4.1@sha256:d097cc3e097f2f0d5c45bc7b5a353900b52f6406b20c013c4c6c73c2ea560548
         - name: kind
           value: task
         resolver: bundles
